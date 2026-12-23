@@ -1,0 +1,12 @@
+# compiled files
+bin/
+*.class
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
